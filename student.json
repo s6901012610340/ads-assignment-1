@@ -1,4 +1,5 @@
 {
-  "6901012610340": "REPLACE_WITH_YOUR_STUDENT_ID",
-  "Panumas Muhammatsolaeh": "REPLACE_WITH_YOUR_NAME"
+  "student_id": "6901012610340",
+  "full_name": "Panumas Muhammatsolaeh"
 }
+
